@@ -359,7 +359,7 @@ void AuraMasteringSamplerAudioProcessorEditor::drawTopDisplay (juce::Graphics& g
     const juce::String headerText = showSample
         ? ("Sample: " + audioProcessor.getLoadedSampleName() + "  (Drag & Drop audio file here)")
         : "Original Track (Real-time DAW Audio Stream)";
-    g.drawText (headerText, inner.removeFromTop (18), juce::Justification::centerd);
+    g.drawText (headerText, inner.removeFromTop (18), juce::Justification::left);
 
     const float midY = static_cast<float> (inner.getCentreY());
     const float halfH = static_cast<float> (inner.getHeight()) * 0.44f;
@@ -430,7 +430,7 @@ void AuraMasteringSamplerAudioProcessorEditor::drawVuMeter (juce::Graphics& g, j
 
     g.setColour (AuraColours::textMuted);
     g.setFont (juce::FontOptions (10.5f));
-    g.drawText ("GR " + juce::String (gr, 1) + " dB", area.reduced (4), juce::Justification::bottomCentred);
+    g.drawText ("GR " + juce::String (gr, 1) + " dB", area.reduced (4), juce::Justification::centredBottom);
 }
 
 void AuraMasteringSamplerAudioProcessorEditor::drawVectorscope (juce::Graphics& g, juce::Rectangle<int> area)
