@@ -1,4 +1,4 @@
-name: Build SHiVAKMAX VST3 (Windows)
+name: Build Aura VST3 (Windows)
 
 on:
   push:
@@ -22,11 +22,11 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path dist
-          Copy-Item -Recurse "build/ShivakmaxMasteringSampler_artefacts/Release/VST3/Shivakmax Mastering & Stem Sampler.vst3" "dist/"
-          Copy-Item "build/ShivakmaxMasteringSampler_artefacts/Release/Standalone/Shivakmax Mastering & Stem Sampler.exe" "dist/"
+          Copy-Item -Recurse "build/AuraMasteringSampler_artefacts/Release/VST3/Aura Mastering & Stem Sampler.vst3" "dist/"
+          Copy-Item "build/AuraMasteringSampler_artefacts/Release/Standalone/Aura Mastering & Stem Sampler.exe" "dist/"
 
       - name: Upload Compiled VST3 Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: SHIVAKMAX-Mastering-Stem-Sampler-VST3-Win64
+          name: Aura-Mastering-Stem-Sampler-VST3-Win64
           path: dist/
