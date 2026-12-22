@@ -359,7 +359,7 @@ void AuraMasteringSamplerAudioProcessorEditor::drawTopDisplay (juce::Graphics& g
     const juce::String headerText = showSample
         ? ("Sample: " + audioProcessor.getLoadedSampleName() + "  (Drag & Drop audio file here)")
         : "Original Track (Real-time DAW Audio Stream)";
-    g.drawText (headerText, inner.removeFromTop (18), juce::Justification::left);
+    g.drawText (headerText, inner.removeFromTop (18), juce::Justification::centerd);
 
     const float midY = static_cast<float> (inner.getCentreY());
     const float halfH = static_cast<float> (inner.getHeight()) * 0.44f;
