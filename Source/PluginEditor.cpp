@@ -430,7 +430,7 @@ void AuraMasteringSamplerAudioProcessorEditor::drawVuMeter (juce::Graphics& g, j
 
     g.setColour (AuraColours::textMuted);
     g.setFont (juce::FontOptions (10.5f));
-    g.drawText ("GR " + juce::String (gr, 1) + " dB", area.reduced (4), juce::Justification::bottomCentre);
+    g.drawText ("GR " + juce::String (gr, 1) + " dB", area.reduced (4), juce::Justification::bottomCentred);
 }
 
 void AuraMasteringSamplerAudioProcessorEditor::drawVectorscope (juce::Graphics& g, juce::Rectangle<int> area)
